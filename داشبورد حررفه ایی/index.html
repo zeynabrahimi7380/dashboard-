@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+</head>
+<body>
+
+  <h1>داشبورد مدیریت کاربران</h1>
+
+  <!-- کارت تعداد کاربران -->
+  <h3>تعداد کاربران: <span id="userCount">0</span></h3>
+
+  <!-- فرم افزودن کاربر -->
+  <div>
+    <input type="text" id="name" placeholder="نام">
+    <input type="email" id="email" placeholder="ایمیل">
+
+    <select id="status">
+      <option value="فعال">فعال</option>
+      <option value="غیرفعال">غیرفعال</option>
+    </select>
+
+    <button id="addBtn">افزودن</button>
+  </div>
+
+  <hr>
+
+  <!-- جدول کاربران -->
+  <table border="1" cellpadding="10">
+    <thead>
+      <tr>
+        <th>نام</th>
+        <th>ایمیل</th>
+        <th>وضعیت</th>
+        <th>عملیات</th>
+      </tr>
+    </thead>
+    <tbody id="userTable">
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
